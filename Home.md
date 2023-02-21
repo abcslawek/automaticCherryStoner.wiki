@@ -20,6 +20,8 @@ plastikowym zamykanym pojemniku, umocowanym na profilu aluminiowym. W pokrywie
 pojemnika umieszczony został wyświetlacz LCD, wspomniany **przycisk resetujący działanie**
 **układu**, dioda LED oraz wyłącznik całego układu.
 
+
+![Screenshot_12](https://user-images.githubusercontent.com/56951671/220371800-f2b0219b-af2e-49f2-9888-eb59a4d9174d.png)
 ## Widok główny urządzenia w programie Inventor
 ![Screenshot_3](https://user-images.githubusercontent.com/56951671/220366961-2958f518-210b-4c0c-a89d-e7ddf85235cd.png)
 
