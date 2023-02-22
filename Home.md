@@ -1,6 +1,8 @@
 # Automatyczna drylownica do wiśni
 Automatyczna drylownica do wiśni jest tematem pracy dyplomowej inżynierskiej autorstwa Bartosza Mokrzeckiego oraz Sławomira Lida, obronionej na Politechnice Poznańskiej w roku akademickim 2020/2021, prowadzonej przez Dr Hab. inż Pawła Drapikowskiego.
 
+[Prezentacja w serwisie YouTube](https://www.youtube.com/shorts/l-_eOu30rVU)
+
 Wiśnie pod wpływem grawitacji wpadają do **bębna z otworami**, którym obraca **sterowany silnik krokowy**.
 Wiśnie przemieszczają się do właściwej pozycji gdzie zostaną wydrążone przez **element**
 **wyciskający** operowany **serwomechanizmem**, który jest sterowany **mikrokontrolerem STM32F103RB**.
